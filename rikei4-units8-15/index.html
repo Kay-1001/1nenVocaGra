@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>理系英語４｜語彙練習</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf4f2;color:#172e2c;font:16px/1.55 system-ui,sans-serif}main{max-width:640px;margin:0 auto;padding:24px 16px 48px}section{background:#fff;border:1px solid #cadbd6;border-radius:16px;padding:clamp(16px,5vw,28px);box-shadow:0 4px 18px #174a3920}h1{font-size:clamp(1.3rem,5vw,1.9rem);margin:.35em 0 .65em}h2{font-size:clamp(1.35rem,6vw,2.15rem);overflow-wrap:anywhere;margin:.35em 0 .55em}.tag{font-size:.88em;font-weight:700;color:#286458}.opt,button{font:inherit}button{appearance:none;cursor:pointer;border:1px solid #7e9a93;border-radius:10px;text-align:left;min-height:48px;padding:10px 14px;background:#f8fbfa;color:#172e2c;width:100%;margin:4px 0}button:focus-visible{outline:3px solid #ae5b00;outline-offset:2px}button.primary{background:#14594c;border-color:#14594c;color:white;text-align:center;font-weight:700}.opt.correct{background:#d8f4e0;border-color:#2e7a45}.opt.wrong{background:#ffe6e2;border-color:#a13329}button:disabled{opacity:1;cursor:default}.muted{color:#465d58}.feedback{font-weight:700;min-height:28px;margin:12px 0 3px}.rail{width:100%;height:6px;accent-color:#146555}.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.summary{padding-left:1.4em}.summary li{padding:3px}footer{font-size:.8em;margin:16px 3px}h2:focus{outline:none}@media(max-width:360px){.row{grid-template-columns:1fr}}
+</style>
+<main><p class="tag">理系英語４ · UNIT 8–15</p><h1>語彙練習</h1><section id="panel"></section><footer>自習用。何度でも練習できます。氏名や結果は保存・送信しません。</footer></main>
+<script>
+'use strict';
+const WORDS=[{"u": 8, "w": "squid", "a": "イカ", "p": "n"}, {"u": 8, "w": "tear", "a": "裂け目", "p": "n"}, {"u": 8, "w": "ragged", "a": "ぼろぼろの", "p": "a"}, {"u": 8, "w": "prey", "a": "獲物", "p": "n"}, {"u": 8, "w": "flexible", "a": "柔軟性のある", "p": "a"}, {"u": 8, "w": "fabric", "a": "布地", "p": "n"}, {"u": 8, "w": "mall", "a": "ショッピングセンター", "p": "n"}, {"u": 8, "w": "eliminate", "a": "取り除く", "p": "v"}, {"u": 8, "w": "synthetically", "a": "人工的に合成して", "p": "r"}, {"u": 8, "w": "hazardous", "a": "危険を伴う", "p": "a"}, {"u": 9, "w": "squeeze", "a": "絞る", "p": "v"}, {"u": 9, "w": "annoying", "a": "いらだたしい", "p": "a"}, {"u": 9, "w": "detergent", "a": "洗剤", "p": "n"}, {"u": 9, "w": "dirt", "a": "汚れや泥", "p": "n"}, {"u": 9, "w": "droplet", "a": "小さな液滴", "p": "n"}, {"u": 9, "w": "laundry", "a": "洗濯", "p": "n"}, {"u": 9, "w": "uncoated", "a": "表面がコーティングされていない", "p": "a"}, {"u": 9, "w": "slide", "a": "滑る", "p": "v"}, {"u": 9, "w": "once", "a": "いったん〜すると", "p": "r"}, {"u": 9, "w": "store", "a": "保管する", "p": "v"}, {"u": 10, "w": "regulation", "a": "規制", "p": "n"}, {"u": 10, "w": "enforcement", "a": "法律や規則を実施すること", "p": "n"}, {"u": 10, "w": "shortage", "a": "不足", "p": "n"}, {"u": 10, "w": "profit", "a": "利益を得る", "p": "v"}, {"u": 10, "w": "spot", "a": "見つける・見抜く", "p": "v"}, {"u": 10, "w": "analyze", "a": "分析する", "p": "v"}, {"u": 10, "w": "ongoing", "a": "現在も続いている", "p": "a"}, {"u": 10, "w": "genuine", "a": "本物の", "p": "a"}, {"u": 10, "w": "confirm", "a": "確かめる", "p": "v"}, {"u": 10, "w": "ultimate", "a": "究極の", "p": "a"}, {"u": 11, "w": "likewise", "a": "同様に", "p": "r"}, {"u": 11, "w": "texture", "a": "手ざわり・食感", "p": "n"}, {"u": 11, "w": "perception", "a": "知覚", "p": "n"}, {"u": 11, "w": "aesthetics", "a": "見た目の美しさ", "p": "n"}, {"u": 11, "w": "noticeable", "a": "気づきやすい", "p": "a"}, {"u": 11, "w": "evaluate", "a": "評価する", "p": "v"}, {"u": 11, "w": "questionnaire", "a": "アンケート", "p": "n"}, {"u": 11, "w": "preference", "a": "好み", "p": "n"}, {"u": 11, "w": "pupil", "a": "瞳孔", "p": "n"}, {"u": 11, "w": "sensory", "a": "感覚に関する", "p": "a"}, {"u": 12, "w": "junk", "a": "がらくた", "p": "n"}, {"u": 12, "w": "abandoned", "a": "放棄された", "p": "a"}, {"u": 12, "w": "marble", "a": "ビー玉", "p": "n"}, {"u": 12, "w": "fleck", "a": "小さなかけら", "p": "n"}, {"u": 12, "w": "replace", "a": "取り替える", "p": "v"}, {"u": 12, "w": "inevitable", "a": "避けられない", "p": "a"}, {"u": 12, "w": "mass", "a": "質量", "p": "n"}, {"u": 12, "w": "withstand", "a": "耐える", "p": "v"}, {"u": 12, "w": "diameter", "a": "直径", "p": "n"}, {"u": 12, "w": "potential", "a": "見込み・可能性", "p": "n"}, {"u": 13, "w": "degrade", "a": "劣化させる", "p": "v"}, {"u": 13, "w": "erosion", "a": "浸食", "p": "n"}, {"u": 13, "w": "collapse", "a": "崩壊する", "p": "v"}, {"u": 13, "w": "layer", "a": "層", "p": "n"}, {"u": 13, "w": "coverage", "a": "適用範囲", "p": "n"}, {"u": 13, "w": "rigor", "a": "厳しさ", "p": "n"}, {"u": 13, "w": "reinforce", "a": "補強する", "p": "v"}, {"u": 13, "w": "hostile", "a": "過酷な・好ましくない", "p": "a"}, {"u": 13, "w": "formulation", "a": "配合・調合", "p": "n"}, {"u": 13, "w": "tremendous", "a": "ものすごい", "p": "a"}, {"u": 14, "w": "soar", "a": "舞い上がる", "p": "v"}, {"u": 14, "w": "turbulence", "a": "乱気流", "p": "n"}, {"u": 14, "w": "current", "a": "気流・流れ", "p": "n"}, {"u": 14, "w": "migrate", "a": "移動する・渡りをする", "p": "v"}, {"u": 14, "w": "gust", "a": "突風", "p": "n"}, {"u": 14, "w": "chaotic", "a": "無秩序な", "p": "a"}, {"u": 14, "w": "spiraling", "a": "渦巻き状の", "p": "a"}, {"u": 14, "w": "altitude", "a": "高度", "p": "n"}, {"u": 14, "w": "strategy", "a": "戦略", "p": "n"}, {"u": 14, "w": "autonomous", "a": "自律的な", "p": "a"}, {"u": 15, "w": "quest", "a": "探求", "p": "n"}, {"u": 15, "w": "row", "a": "並び・列", "p": "n"}, {"u": 15, "w": "maize", "a": "トウモロコシ", "p": "n"}, {"u": 15, "w": "starch", "a": "でんぷん", "p": "n"}, {"u": 15, "w": "enzymes", "a": "酵素", "p": "n"}, {"u": 15, "w": "solution", "a": "溶液", "p": "n"}, {"u": 15, "w": "ultrasound", "a": "超音波", "p": "n"}, {"u": 15, "w": "obstacle", "a": "障害物", "p": "n"}, {"u": 15, "w": "concern", "a": "懸念", "p": "n"}, {"u": 15, "w": "diluted", "a": "薄められた", "p": "a"}];
+const GROUPS=[[8,9],[10,11],[12,13],[14,15]];
+const DECOYS={
+ n:['光の反射','温度差','摩擦','流量','圧力','試料','測定値','充電器','湿度','振動','連結部','密度','観察結果','断熱材','拡大率','原材料','消費量','空洞','荷重','散乱','結晶','平衡','水蒸気','交流','端末','測定誤差'],
+ a:['水平な','断続的な','対称な','半透明の','円形の','水に溶けやすい','多孔質の','光沢のある','逆方向の','等間隔の','絶縁性の高い','均一な','可視の','無色の','平行な'],
+ v:['取り付ける','折りたたむ','加熱する','冷却する','圧縮する','拡大する','着色する','乾かす','書き戻す','組み立てる','発光する','浮かべる','混ぜる','切断する','回転させる','測定する'],
+ r:['徐々に','交互に','わずかに','むしろ','一時的に','前もって','繰り返し','意図的に','偶然に','少なくとも','最終的に','直ちに']
+};
+const EXTRAS={
+ 'tear':['亀裂ではない接合部'], 'slide':['ずらす'], 'spot':['点検する'],
+ 'store':['充電する'], 'mass':['密度'], 'marble':['結晶'], 'soar':['浮かべる'],
+ 'current':['交流','流量'], 'turbulence':['振動'], 'synthetically':['意図的に'],
+ 'layer':['断熱材'], 'diameter':['拡大率'], 'fabric':['原材料'],
+ 'solution':['水蒸気'], 'degrade':['切断する','乾かす'], 'rigor':['平衡'],
+ 'formulation':['原材料'], 'altitude':['荷重']
+};
+const NOTE={maize:'maize は「トウモロコシ」。発音が同じ maze は「迷路」。'};
+const p=document.getElementById('panel');
+let round=[],at=0,miss=[],group=null,answered=false;
+function elt(tag,text,parent=p,cls=''){const e=document.createElement(tag);if(text!==null)e.textContent=text;if(cls)e.className=cls;parent.append(e);return e}
+function btn(label,fn,parent=p,cls=''){const e=elt('button',label,parent,cls);e.type='button';e.addEventListener('click',fn);return e}
+function shuffle(xs){const a=[...xs];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function groupLabel([a,b]){return 'Unit '+a+'・'+b}
+function title(text,focus){const h=elt('h2',text);if(focus){h.tabIndex=-1;h.focus()}return h}
+function home(focus=false){p.replaceChildren();title('練習する範囲を選ぶ',focus);elt('p','英単語に合う日本語の意味を選びましょう。各セット20語。何度でも練習できます。');for(const g of GROUPS)btn(groupLabel(g)+'　20問',()=>start(g),p,'primary');}
+function start(g,subset=null){group=g;round=shuffle(subset??WORDS.filter(x=>g.includes(x.u)));at=0;miss=[];question()}
+function options(w){const banned=new Set([w.a,...(EXTRAS[w.w]??[])]);return shuffle([w.a,...shuffle(DECOYS[w.p].filter(x=>!banned.has(x))).slice(0,3)])}
+function question(){
+  p.replaceChildren();answered=false;const w=round[at];elt('div',groupLabel(group)+' ／ '+(at+1)+' / '+round.length,p,'tag');
+  const meter=elt('progress',null,p,'rail');meter.max=round.length;meter.value=at+1;meter.setAttribute('aria-label','出題の進み具合');
+  title(w.w,true);
+  const box=elt('div',null), feedback=elt('p','',p,'feedback');
+  feedback.setAttribute('role','status');
+  const picked=options(w),bs=[];
+  picked.forEach((a,i)=>{bs.push(btn(a,()=>{
+    if(answered)return;answered=true;const ok=a===w.a;if(!ok)miss.push(w);
+    bs.forEach((b,j)=>{b.disabled=true;if(picked[j]===w.a)b.classList.add('correct');else if(i===j)b.classList.add('wrong')});
+    feedback.textContent=(ok?'正解。':'正解は「'+w.a+'」。')+(NOTE[w.w]?' '+NOTE[w.w]:'');
+    btn(at+1===round.length?'練習を終える':'次の問題へ',()=>{at++;if(at===round.length)result();else question()},p,'primary').focus();
+  },box,'opt'));});
+}
+function result(){
+ p.replaceChildren();elt('p',groupLabel(group),p,'tag');title('練習おつかれさま',true);
+ if(miss.length){elt('p','間違えた語');const ul=elt('ul',null,p,'summary');for(const w of miss)elt('li',w.w+'：'+w.a,ul);}
+ if(miss.length){const wrong=[...miss];btn('間違えた語だけやり直す',()=>start(group,wrong),p,'primary')}
+ const row=elt('div',null,p,'row');btn('このセットをもう一度',()=>start(group),row);btn('セット選択に戻る',()=>home(true),row);
+}
+home();
+</script></html>
